@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // WinterCare AI uses Firebase Authentication for Google Sign-In;
+    // all application records are managed by the Express / Amazon DynamoDB backend.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "users": [
+    {
+      "userId": "usr-donor-arjun",
+      "name": "Arjun Santhosh",
+      "email": "arjun.donor@demo.wintercare.org",
+      "role": "donor",
+      "phone": "+91 98470 11223",
+      "location": "Trivandrum, Kerala",
+      "isActive": true,
+      "isDemoAccount": true,
+      "createdAt": "2026-11-19T06:35:12.841Z"
+    },
+    {
+      "userId": "usr-vol-meera",
+      "name": "Meera Nair",
+      "email": "meera.volunteer@demo.wintercare.org",
+      "role": "volunteer",
+      "phone": "+91 94471 44556",
+      "location": "Trivandrum, Kerala",
+      "availability": "Weekdays & Evenings",
+      "isActive": true,
+      "isDemoAccount": true,
+      "createdAt": "2026-11-25T06:35:12.841Z"
+    },
+    {
+      "userId": "usr-shelter-hope",
+      "name": "Hope Shelter Coordinator",
+      "email": "hope.shelter@demo.wintercare.org",
+      "role": "shelter",
+      "phone": "+91 471 233 8890",
+      "location": "Statue Junction, Trivandrum",
+      "shelterId": "shl-hope-tvm",
+      "isActive": true,
+      "isDemoAccount": true,
+      "createdAt": "2026-11-07T06:35:12.841Z"
+    },
+    {
+      "userId": "usr-donor-rohan",
+      "name": "Rohan Menon",
+      "email": "rohan.donor@demo.wintercare.org",
+      "role": "donor",
+      "phone": "+91 98950 77881",
+      "location": "Kollam, Kerala",
+      "isActive": true,
+      "isDemoAccount": true,
+      "createdAt": "2026-12-02T06:35:12.841Z"
+    },
+    {
+      "userId": "usr-vol-kiran",
+      "name": "Kiran Thomas",
+      "email": "kiran.volunteer@demo.wintercare.org",
+      "role": "volunteer",
+      "phone": "+91 97450 22334",
+      "location": "Kochi, Kerala",
+      "availability": "Weekends Full Day",
+      "isActive": true,
+      "isDemoAccount": true,
+      "createdAt": "2026-12-05T06:35:12.841Z"
+    }
+  ],
+  "donations": [
+    {
+      "donationId": "don-1001",
+      "donorId": "usr-donor-arjun",
+      "donorName": "Arjun Santhosh",
+      "itemName": "Insulated Hooded Winter Jacket",
+      "category": "Jackets",
+      "quantity": 10,
+      "condition": "Good",
+      "description": "Clean, insulated waterproof puffer jackets in assorted adult sizes.",
+      "imageUrls": [
+        "/src/assets/images/item_winter_jacket_1797488901612.jpg"
+      ],
+      "location": "Trivandrum, Kerala",
+      "latitude": 8.5241,
+      "longitude": 76.9366,
+      "pickupDate": "2026-12-18T06:35:12.841Z",
+      "instructions": "Call 15 minutes before pickup at Kowdiar Gate.",
+      "status": "Available",
+      "trackingId": "WC-TRK-2026-1001",
+      "createdAt": "2026-12-17T00:35:12.841Z"
+    },
+    {
+      "donationId": "don-1002",
+      "donorId": "usr-donor-arjun",
+      "donorName": "Arjun Santhosh",
+      "itemName": "Heavy Knitted Wool Blankets",
+      "category": "Blankets",
+      "quantity": 5,
+      "condition": "Like New",
+      "description": "Freshly laundered thick wool blankets folded and sealed in bags.",
+      "imageUrls": [
+        "/src/assets/images/item_wool_blankets_1797488900742.jpg"
+      ],
+      "location": "Trivandrum, Kerala",
+      "latitude": 8.5065,
+      "longitude": 76.9571,
+      "pickupDate": "2026-12-16T18:35:12.841Z",
+      "instructions": "Front porch pickup available.",
+      "status": "Confirmed",
+      "allocatedShelterId": "shl-hope-tvm",
+      "allocatedShelterName": "Hope Shelter (Demo)",
+      "allocatedRequestId": "req-001",
+      "trackingId": "WC-TRK-2026-1002",
+      "createdAt": "2026-12-15T06:35:12.841Z"
+    },
+    {
+      "donationId": "don-1003",
+      "donorId": "usr-donor-rohan",
+      "donorName": "Rohan Menon",
+      "itemName": "Thermal Knit Winter Gloves",
+      "category": "Gloves",
+      "quantity": 20,
+      "condition": "Good",
+      "description": "20 pairs of lined thermal gloves for cold nights.",
+      "imageUrls": [
+        "/src/assets/images/item_winter_gloves_1797488900876.jpg"
+      ],
+      "location": "Kollam, Kerala",
+      "latitude": 8.8932,
+      "longitude": 76.6141,
+      "pickupDate": "2026-12-17T02:35:12.841Z",
+      "instructions": "Available at community center desk.",
+      "status": "In Transit",
+      "allocatedShelterId": "shl-thrissur-aid",
+      "allocatedShelterName": "Thrissur Winter Aid Center (Demo)",
+      "allocatedRequestId": "req-005",
+      "trackingId": "WC-TRK-2026-1003",
+      "createdAt": "2026-12-16T06:35:12.841Z"
+    },
+    {
+      "donationId": "don-1004",
+      "donorId": "usr-donor-arjun",
+      "donorName": "Arjun Santhosh",
+      "itemName": "Fair-Isle Wool Knit Sweaters",
+      "category": "Sweaters",
+      "quantity": 8,
+      "condition": "Good",
+      "description": "Warm heritage wool sweaters suitable for teenagers and adults.",
+      "imageUrls": [
+        "/src/assets/images/item_knit_sweater_1797488902799.jpg"
+      ],
+      "location": "Kozhikode, Kerala",
+      "latitude": 11.2588,
+      "longitude": 75.7804,
+      "pickupDate": "2026-12-19T06:35:12.841Z",
+      "instructions": "Packed in two moisture-proof boxes.",
+      "status": "Available",
+      "trackingId": "WC-TRK-2026-1004",
+      "createdAt": "2026-12-16T19:35:12.841Z"
+    },
+    {
+      "donationId": "don-1005",
+      "donorId": "usr-donor-rohan",
+      "donorName": "Rohan Menon",
+      "itemName": "Quilted Winter Fleece Blankets",
+      "category": "Blankets",
+      "quantity": 12,
+      "condition": "New",
+      "description": "Brand new fleece blankets donated by local textile cooperative.",
+      "imageUrls": [
+        "/src/assets/images/item_wool_blankets_1797488900742.jpg"
+      ],
+      "location": "Trivandrum, Kerala",
+      "latitude": 8.5149,
+      "longitude": 76.9412,
+      "pickupDate": "2026-12-17T18:35:12.841Z",
+      "instructions": "Ask for warehouse desk B.",
+      "status": "Available",
+      "trackingId": "WC-TRK-2026-1005",
+      "createdAt": "2026-12-17T04:35:12.841Z"
+    }
+  ],
+  "shelters": [
+    {
+      "shelterId": "shl-hope-tvm",
+      "organizationName": "Hope Shelter (Demo)",
+      "address": "Statue Junction, MG Road, Trivandrum",
+      "city": "Trivandrum",
+      "latitude": 8.4974,
+      "longitude": 76.9498,
+      "contact": "+91 471 233 8890",
+      "email": "hope.shelter@demo.wintercare.org",
+      "verificationStatus": "Verified",
+      "urgency": "Urgent",
+      "stockHealthPercent": 42,
+      "totalCapacity": 240,
+      "currentStock": 101,
+      "isDemoData": true,
+      "createdAt": "2026-10-18T06:35:12.841Z"
+    },
+    {
+      "shelterId": "shl-coastal-kollam",
+      "organizationName": "Coastal Care Shelter (Demo)",
+      "address": "Chinnakada Harbour Road, Kollam",
+      "city": "Kollam",
+      "latitude": 8.8932,
+      "longitude": 76.6141,
+      "contact": "+91 474 274 1120",
+      "email": "coastal.care@demo.wintercare.org",
+      "verificationStatus": "Verified",
+      "urgency": "Urgent",
+      "stockHealthPercent": 35,
+      "totalCapacity": 180,
+      "currentStock": 63,
+      "isDemoData": true,
+      "createdAt": "2026-10-26T06:35:12.841Z"
+    },
+    {
+      "shelterId": "shl-malabar-kozhikode",
+      "organizationName": "Malabar Night Refuge (Demo)",
+      "address": "Mavoor Road, Kozhikode",
+      "city": "Kozhikode",
+      "latitude": 11.2588,
+      "longitude": 75.7804,
+      "contact": "+91 495 272 4401",
+      "email": "malabar.refuge@demo.wintercare.org",
+      "verificationStatus": "Verified",
+      "urgency": "Moderate",
+      "stockHealthPercent": 68,
+      "totalCapacity": 200,
+      "currentStock": 136,
+      "isDemoData": true,
+      "createdAt": "2026-11-02T06:35:12.841Z"
+    },
+    {
+      "shelterId": "shl-harbor-kochi",
+      "organizationName": "Ernakulam Harbor Relief (Demo)",
+      "address": "Marine Drive East, Kochi",
+      "city": "Kochi",
+      "latitude": 9.9816,
+      "longitude": 76.2999,
+      "contact": "+91 484 236 9981",
+      "email": "harbor.kochi@demo.wintercare.org",
+      "verificationStatus": "Verified",
+      "urgency": "Normal",
+      "stockHealthPercent": 84,
+      "totalCapacity": 300,
+      "currentStock": 252,
+      "isDemoData": true,
+      "createdAt": "2026-11-08T06:35:12.841Z"
+    },
+    {
+      "shelterId": "shl-highland-wayanad",
+      "organizationName": "Highland Warmth Trust (Demo)",
+      "address": "Kalpetta Main Road, Wayanad",
+      "city": "Wayanad",
+      "latitude": 11.6103,
+      "longitude": 76.0831,
+      "contact": "+91 4936 204 511",
+      "email": "highland.trust@demo.wintercare.org",
+      "verificationStatus": "Pending",
+      "urgency": "Urgent",
+      "stockHealthPercent": 28,
+      "totalCapacity": 150,
+      "currentStock": 42,
+      "isDemoData": true,
+      "createdAt": "2026-12-12T06:35:12.841Z"
+    },
+    {
+      "shelterId": "shl-thrissur-aid",
+      "organizationName": "Thrissur Winter Aid Center (Demo)",
+      "address": "Swaraj Round North, Thrissur",
+      "city": "Thrissur",
+      "latitude": 10.5276,
+      "longitude": 76.2144,
+      "contact": "+91 487 242 3319",
+      "email": "thrissur.aid@demo.wintercare.org",
+      "verificationStatus": "Verified",
+      "urgency": "Moderate",
+      "stockHealthPercent": 75,
+      "totalCapacity": 220,
+      "currentStock": 165,
+      "isDemoData": true,
+      "createdAt": "2026-11-16T06:35:12.841Z"
+    }
+  ],
+  "requests": [
+    {
+      "requestId": "req-001",
+      "shelterId": "shl-hope-tvm",
+      "shelterName": "Hope Shelter (Demo)",
+      "itemCategory": "Blankets",
+      "itemName": "Heavy Wool Blankets",
+      "quantityRequired": 25,
+      "quantityFulfilled": 5,
+      "urgency": "Urgent",
+      "status": "Partially Fulfilled",
+      "notes": "Night temperatures dropping; needed urgently for senior residents.",
+      "createdAt": "2026-12-17T03:35:12.841Z"
+    },
+    {
+      "requestId": "req-002",
+      "shelterId": "shl-coastal-kollam",
+      "shelterName": "Coastal Care Shelter (Demo)",
+      "itemCategory": "Jackets",
+      "itemName": "Insulated Winter Jackets",
+      "quantityRequired": 18,
+      "quantityFulfilled": 0,
+      "urgency": "Urgent",
+      "status": "Open",
+      "notes": "Needed for coastal night-shift workers and families.",
+      "createdAt": "2026-12-17T01:35:12.841Z"
+    },
+    {
+      "requestId": "req-003",
+      "shelterId": "shl-malabar-kozhikode",
+      "shelterName": "Malabar Night Refuge (Demo)",
+      "itemCategory": "Sweaters",
+      "itemName": "Warm Wool Sweaters",
+      "quantityRequired": 20,
+      "quantityFulfilled": 8,
+      "urgency": "Moderate",
+      "status": "Partially Fulfilled",
+      "notes": "Adult medium and large sizes prioritized.",
+      "createdAt": "2026-12-16T16:35:12.841Z"
+    },
+    {
+      "requestId": "req-004",
+      "shelterId": "shl-highland-wayanad",
+      "shelterName": "Highland Warmth Trust (Demo)",
+      "itemCategory": "Blankets",
+      "itemName": "Thermal Fleece Blankets",
+      "quantityRequired": 40,
+      "quantityFulfilled": 0,
+      "urgency": "Urgent",
+      "status": "Open",
+      "notes": "High-altitude cold spell affecting 40 families.",
+      "createdAt": "2026-12-16T22:35:12.841Z"
+    },
+    {
+      "requestId": "req-005",
+      "shelterId": "shl-thrissur-aid",
+      "shelterName": "Thrissur Winter Aid Center (Demo)",
+      "itemCategory": "Gloves",
+      "itemName": "Thermal Knit Gloves",
+      "quantityRequired": 30,
+      "quantityFulfilled": 10,
+      "urgency": "Normal",
+      "status": "Partially Fulfilled",
+      "notes": "Standard community drive distribution.",
+      "createdAt": "2026-12-15T06:35:12.841Z"
+    }
+  ],
+  "assignments": [
+    {
+      "assignmentId": "asg-2001",
+      "donationId": "don-1002",
+      "itemName": "Heavy Knitted Wool Blankets",
+      "category": "Blankets",
+      "quantity": 5,
+      "volunteerId": "usr-vol-meera",
+      "volunteerName": "Meera Nair",
+      "shelterId": "shl-hope-tvm",
+      "shelterName": "Hope Shelter (Demo)",
+      "pickupLocation": "Kowdiar, Trivandrum",
+      "deliveryLocation": "Statue Junction, MG Road, Trivandrum",
+      "pickupStatus": "Completed",
+      "deliveryStatus": "Confirmed by Shelter",
+      "taskStatus": "Delivered",
+      "assignedAt": "2026-12-15T06:35:12.841Z",
+      "updatedAt": "2026-12-16T06:35:12.841Z"
+    },
+    {
+      "assignmentId": "asg-2002",
+      "donationId": "don-1003",
+      "itemName": "Thermal Knit Winter Gloves",
+      "category": "Gloves",
+      "quantity": 20,
+      "volunteerId": "usr-vol-meera",
+      "volunteerName": "Meera Nair",
+      "shelterId": "shl-thrissur-aid",
+      "shelterName": "Thrissur Winter Aid Center (Demo)",
+      "pickupLocation": "Chinnakada, Kollam",
+      "deliveryLocation": "Swaraj Round North, Thrissur",
+      "pickupStatus": "Picked up",
+      "deliveryStatus": "En route",
+      "taskStatus": "In transit",
+      "assignedAt": "2026-12-16T12:35:12.841Z",
+      "updatedAt": "2026-12-17T04:35:12.841Z"
+    },
+    {
+      "assignmentId": "asg-2003",
+      "donationId": "don-1005",
+      "itemName": "Quilted Winter Fleece Blankets",
+      "category": "Blankets",
+      "quantity": 12,
+      "shelterId": "shl-hope-tvm",
+      "shelterName": "Hope Shelter (Demo)",
+      "pickupLocation": "Pattom Warehouse, Trivandrum",
+      "deliveryLocation": "Statue Junction, MG Road, Trivandrum",
+      "pickupStatus": "Awaiting Volunteer",
+      "deliveryStatus": "Pending",
+      "taskStatus": "Assigned",
+      "assignedAt": "2026-12-17T05:35:12.841Z",
+      "updatedAt": "2026-12-17T05:35:12.841Z"
+    }
+  ],
+  "tracking": [
+    {
+      "trackingId": "WC-TRK-2026-1002",
+      "donationId": "don-1002",
+      "qrCodeToken": "QR-WC-1002-VERIFIED",
+      "currentStatus": "Delivery confirmed",
+      "updatedAt": "2026-12-16T06:35:12.841Z",
+      "statusHistory": [
+        {
+          "step": "Donation created",
+          "completed": true,
+          "timestamp": "2026-12-15T06:35:12.841Z",
+          "actor": "Arjun Santhosh",
+          "note": "5 Heavy Knitted Wool Blankets listed."
+        },
+        {
+          "step": "Request matched",
+          "completed": true,
+          "timestamp": "2026-12-15T06:35:12.841Z",
+          "actor": "WinterCare AI + Donor",
+          "note": "Matched 96% with Hope Shelter (Demo)."
+        },
+        {
+          "step": "Volunteer assigned",
+          "completed": true,
+          "timestamp": "2026-12-15T06:35:12.841Z",
+          "actor": "Meera Nair",
+          "note": "Volunteer accepted pickup route."
+        },
+        {
+          "step": "Item picked up",
+          "completed": true,
+          "timestamp": "2026-12-15T18:35:12.841Z",
+          "actor": "Meera Nair",
+          "note": "Collected from Trivandrum pickup point."
+        },
+        {
+          "step": "Item in transit",
+          "completed": true,
+          "timestamp": "2026-12-15T23:23:12.841Z",
+          "actor": "Meera Nair",
+          "note": "En route via MG Road corridor."
+        },
+        {
+          "step": "Delivered to shelter",
+          "completed": true,
+          "timestamp": "2026-12-16T04:11:12.841Z",
+          "actor": "Meera Nair",
+          "note": "Handed over at shelter reception."
+        },
+        {
+          "step": "Delivery confirmed",
+          "completed": true,
+          "timestamp": "2026-12-16T06:35:12.841Z",
+          "actor": "Hope Shelter Coordinator",
+          "note": "QR verified and added to shelter inventory."
+        }
+      ]
+    },
+    {
+      "trackingId": "WC-TRK-2026-1003",
+      "donationId": "don-1003",
+      "qrCodeToken": "QR-WC-1003-TRANSIT",
+      "currentStatus": "Item in transit",
+      "updatedAt": "2026-12-17T07:03:06.177Z",
+      "statusHistory": [
+        {
+          "step": "Donation created",
+          "completed": true,
+          "timestamp": "2026-12-16T06:35:12.841Z",
+          "actor": "Rohan Menon",
+          "note": "20 pairs Thermal Knit Winter Gloves submitted."
+        },
+        {
+          "step": "Request matched",
+          "completed": true,
+          "timestamp": "2026-12-16T10:35:12.841Z",
+          "actor": "WinterCare AI + Donor",
+          "note": "Matched with Thrissur Winter Aid Center (Demo)."
+        },
+        {
+          "step": "Volunteer assigned",
+          "completed": true,
+          "timestamp": "2026-12-16T12:35:12.841Z",
+          "actor": "Meera Nair",
+          "note": "Assigned to volunteer courier."
+        },
+        {
+          "step": "Item picked up",
+          "completed": true,
+          "timestamp": "2026-12-17T02:35:12.841Z",
+          "actor": "Meera Nair",
+          "note": "Picked up at Kollam community desk."
+        },
+        {
+          "step": "Item in transit",
+          "completed": true,
+          "timestamp": "2026-12-17T04:35:12.841Z",
+          "actor": "Meera Nair",
+          "note": "In transit toward Thrissur."
+        },
+        {
+          "step": "Delivered to shelter",
+          "completed": false
+        },
+        {
+          "step": "Delivery confirmed",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "trackingId": "WC-TRK-2026-1001",
+      "donationId": "don-1001",
+      "qrCodeToken": "QR-WC-1001-OPEN",
+      "currentStatus": "Donation created",
+      "updatedAt": "2026-12-17T00:35:12.841Z",
+      "statusHistory": [
+        {
+          "step": "Donation created",
+          "completed": true,
+          "timestamp": "2026-12-17T00:35:12.841Z",
+          "actor": "Arjun Santhosh",
+          "note": "10 Insulated Hooded Winter Jackets awaiting AI shelter match."
+        },
+        {
+          "step": "Request matched",
+          "completed": false
+        },
+        {
+          "step": "Volunteer assigned",
+          "completed": false
+        },
+        {
+          "step": "Item picked up",
+          "completed": false
+        },
+        {
+          "step": "Item in transit",
+          "completed": false
+        },
+        {
+          "step": "Delivered to shelter",
+          "completed": false
+        },
+        {
+          "step": "Delivery confirmed",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "trackingId": "WC-TRK-2026-1004",
+      "donationId": "don-1004",
+      "qrCodeToken": "QR-WC-1004-OPEN",
+      "currentStatus": "Donation created",
+      "updatedAt": "2026-12-16T19:35:12.841Z",
+      "statusHistory": [
+        {
+          "step": "Donation created",
+          "completed": true,
+          "timestamp": "2026-12-16T19:35:12.841Z",
+          "actor": "Arjun Santhosh",
+          "note": "8 Fair-Isle Wool Knit Sweaters listed."
+        },
+        {
+          "step": "Request matched",
+          "completed": false
+        },
+        {
+          "step": "Volunteer assigned",
+          "completed": false
+        },
+        {
+          "step": "Item picked up",
+          "completed": false
+        },
+        {
+          "step": "Item in transit",
+          "completed": false
+        },
+        {
+          "step": "Delivered to shelter",
+          "completed": false
+        },
+        {
+          "step": "Delivery confirmed",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "trackingId": "WC-TRK-2026-1005",
+      "donationId": "don-1005",
+      "qrCodeToken": "QR-WC-1005-OPEN",
+      "currentStatus": "Donation created",
+      "updatedAt": "2026-12-17T04:35:12.841Z",
+      "statusHistory": [
+        {
+          "step": "Donation created",
+          "completed": true,
+          "timestamp": "2026-12-17T04:35:12.841Z",
+          "actor": "Rohan Menon",
+          "note": "12 Quilted Winter Fleece Blankets ready for shelter allocation."
+        },
+        {
+          "step": "Request matched",
+          "completed": false
+        },
+        {
+          "step": "Volunteer assigned",
+          "completed": false
+        },
+        {
+          "step": "Item picked up",
+          "completed": false
+        },
+        {
+          "step": "Item in transit",
+          "completed": false
+        },
+        {
+          "step": "Delivered to shelter",
+          "completed": false
+        },
+        {
+          "step": "Delivery confirmed",
+          "completed": false
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "notificationId": "ntf-6379bd16",
+      "userId": "usr-vol-meera",
+      "roleTarget": "volunteer",
+      "message": "Meera Nair registered as a WinterCare volunteer in Trivandrum, Kerala.",
+      "type": "volunteer",
+      "isRead": false,
+      "createdAt": "2026-12-17T07:03:06.173Z"
+    },
+    {
+      "notificationId": "ntf-b353efc6",
+      "userId": "usr-donor-arjun",
+      "roleTarget": "donor",
+      "message": "New donation submitted: 3x Verification Fleece Blanket in Kochi, Kerala.",
+      "type": "donation",
+      "isRead": false,
+      "relatedId": "don-48750af5",
+      "createdAt": "2026-12-17T07:03:06.156Z"
+    },
+    {
+      "notificationId": "ntf-34468af3",
+      "roleTarget": "admin",
+      "message": "New shelter/partnership inquiry from Test Coordinator (test@example.org).",
+      "type": "request",
+      "isRead": false,
+      "relatedId": "cnt-1a3e4b9a",
+      "createdAt": "2026-12-17T07:03:06.139Z"
+    },
+    {
+      "notificationId": "ntf-95fac8fc",
+      "roleTarget": "admin",
+      "message": "New shelter/partnership inquiry from Test Coordinator (test@example.org).",
+      "type": "request",
+      "isRead": false,
+      "relatedId": "cnt-e549b008",
+      "createdAt": "2026-12-17T07:02:50.929Z"
+    },
+    {
+      "notificationId": "ntf-01",
+      "roleTarget": "donor",
+      "message": "Hope Shelter (Demo) published an urgent request for 25 Heavy Wool Blankets.",
+      "type": "urgent",
+      "isRead": false,
+      "relatedId": "req-001",
+      "createdAt": "2026-12-17T03:35:12.841Z"
+    },
+    {
+      "notificationId": "ntf-02",
+      "userId": "usr-donor-arjun",
+      "roleTarget": "donor",
+      "message": "Delivery confirmed for your 5 Heavy Knitted Wool Blankets at Hope Shelter.",
+      "type": "delivery",
+      "isRead": false,
+      "relatedId": "WC-TRK-2026-1002",
+      "createdAt": "2026-12-16T06:35:12.841Z"
+    },
+    {
+      "notificationId": "ntf-03",
+      "roleTarget": "volunteer",
+      "message": "New pickup assignment available: 12 Quilted Winter Fleece Blankets in Trivandrum.",
+      "type": "volunteer",
+      "isRead": false,
+      "relatedId": "asg-2003",
+      "createdAt": "2026-12-17T05:35:12.841Z"
+    },
+    {
+      "notificationId": "ntf-04",
+      "roleTarget": "shelter",
+      "message": "AI Matching found 10 Insulated Hooded Winter Jackets near Coastal Care Shelter.",
+      "type": "match",
+      "isRead": false,
+      "relatedId": "don-1001",
+      "createdAt": "2026-12-17T02:35:12.841Z"
+    }
+  ],
+  "impactLogs": [
+    {
+      "impactId": "imp-01",
+      "donationId": "don-1002",
+      "shelterId": "shl-hope-tvm",
+      "eventType": "DELIVERY_CONFIRMED",
+      "actorName": "Hope Shelter Coordinator",
+      "details": "QR verified receipt of 5 Heavy Knitted Wool Blankets.",
+      "timestamp": "2026-12-16T06:35:12.841Z"
+    },
+    {
+      "impactId": "imp-02",
+      "donationId": "don-1003",
+      "shelterId": "shl-thrissur-aid",
+      "eventType": "IN_TRANSIT",
+      "actorName": "Meera Nair",
+      "details": "Picked up 20 pairs of Thermal Knit Winter Gloves in Kollam.",
+      "timestamp": "2026-12-17T02:35:12.841Z"
+    },
+    {
+      "impactId": "imp-03",
+      "shelterId": "shl-hope-tvm",
+      "eventType": "URGENT_REQUEST_PUBLISHED",
+      "actorName": "Hope Shelter Coordinator",
+      "details": "Published urgent request for 25 Heavy Wool Blankets.",
+      "timestamp": "2026-12-17T03:35:12.841Z"
+    }
+  ],
+  "contactMessages": []
+}

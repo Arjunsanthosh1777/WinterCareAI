@@ -1,0 +1,6 @@
+{
+  "name": "WinterCare AI",
+  "description": "AI-powered smart winter donation management platform connecting donors, NGOs, shelters, and volunteers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
